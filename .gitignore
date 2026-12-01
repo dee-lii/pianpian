@@ -1,0 +1,28 @@
+# macOS / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Reverse-engineering & local unpacked workspaces
+ios-reauth/
+unpacked/
+reconstructed/
+
+# Android / Gradle build & local secrets
+.gradle/
+.kotlin/
+build/
+app/build/
+data/build/
+local.properties
+*.jks
+*.keystore
+*.apk
+
+# Web / Node build & runtime data
+web/node_modules/
+web/dist/
+web/dist-server/
+web/data/
+*.log

@@ -1,0 +1,20 @@
+services:
+  insav-web:
+    build:
+      context: .
+      args:
+        # 如宿主机未配置 Docker Hub 镜像加速器，可取消下一行注释使用国内镜像源：
+        # NODE_IMAGE: docker.m.daocloud.io/library/node:22-alpine
+        NPM_REGISTRY: https://registry.npmmirror.com
+        APK_MIRROR: mirrors.aliyun.com
+    container_name: insav-web
+    ports:
+      - "3880:3880"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - TZ=Asia/Shanghai
+      - PORT=3880
+      # 可选：首次启动默认开启 PIN 锁（也可在网页“系统设置”中随时修改）
+      # - INSAV_PIN=1234
+    restart: unless-stopped

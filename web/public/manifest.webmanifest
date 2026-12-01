@@ -1,0 +1,18 @@
+{
+  "name": "INSAV · 私有影院",
+  "short_name": "INSAV",
+  "description": "多源聚合流媒体与本地反代播放中心",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090E",
+  "theme_color": "#09090E",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
